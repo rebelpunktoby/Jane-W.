@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" role="img">
+  <!-- Stage 4 · Assembly: an embroidered fan panel meeting its setting -->
+  <g stroke-width="1.5" stroke-linecap="round">
+    <!-- setting: open frame drawn as corners -->
+    <g stroke="#D4AF6A">
+      <path d="M64 66 h26 M64 66 v26"/>
+      <path d="M176 66 h-26 M176 66 v26"/>
+      <path d="M64 154 h26 M64 154 v-26"/>
+      <path d="M176 154 h-26 M176 154 v-26"/>
+    </g>
+    <!-- fan-shaped panel, offset above, moving into place -->
+    <path d="M120 58 C 104 58 92 50 86 40 C 96 30 144 30 154 40 C 148 50 136 58 120 58 Z"
+          transform="translate(0,4)" stroke="#F6F0E2"/>
+    <path d="M120 64 V 96" stroke="#F6F0E2" stroke-dasharray="2 5"/>
+    <path d="M115 90 l5 8 l5 -8" stroke="#F6F0E2"/>
+    <!-- its resting outline inside the frame -->
+    <path d="M120 128 C 104 128 92 120 86 110 C 96 100 144 100 154 110 C 148 120 136 128 120 128 Z"
+          stroke="#F6F0E2" opacity=".45"/>
+  </g>
+</svg>
