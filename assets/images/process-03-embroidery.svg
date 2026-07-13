@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" role="img">
+  <!-- Stage 3 · Embroidery: stitch rhythm across a fabric ground -->
+  <g stroke-linecap="round">
+    <!-- fabric edge lines -->
+    <path d="M40 70 C 90 62 150 62 200 70" stroke="#F6F0E2" stroke-width="1.5" opacity=".55"/>
+    <path d="M40 138 C 90 146 150 146 200 138" stroke="#F6F0E2" stroke-width="1.5" opacity=".55"/>
+    <!-- satin-stitch band: parallel strokes with a gentle swell -->
+    <g stroke="#F6F0E2" stroke-width="1.5">
+      <path d="M56 96 l10 20"/><path d="M70 92 l11 26"/><path d="M84 89 l12 30"/>
+      <path d="M98 87 l13 33"/><path d="M112 86 l13 34"/><path d="M126 87 l13 33"/>
+      <path d="M140 89 l12 30"/><path d="M154 92 l11 26"/><path d="M168 96 l10 20"/>
+    </g>
+    <!-- needle path continuing the rhythm -->
+    <path d="M178 116 C 192 108 200 96 204 82" stroke="#D4AF6A" stroke-width="1.5" stroke-dasharray="2 5"/>
+    <circle cx="204" cy="82" r="2.4" fill="#D4AF6A" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" role="img">
+  <!-- Stage 2 · Material selection: a palette of silk threads -->
+  <g stroke-width="1.5" stroke-linecap="round">
+    <!-- skein loops -->
+    <circle cx="72" cy="54" r="7" stroke="#F6F0E2"/>
+    <circle cx="96" cy="54" r="7" stroke="#D4AF6A"/>
+    <circle cx="120" cy="54" r="7" stroke="#A9B9A4"/>
+    <circle cx="144" cy="54" r="7" stroke="#E2E4DC"/>
+    <circle cx="168" cy="54" r="7" stroke="#F6F0E2" opacity=".6"/>
+    <!-- hanging strands, each with its own drift -->
+    <path d="M72 61 C 70 92 76 118 72 150" stroke="#F6F0E2"/>
+    <path d="M96 61 C 98 90 92 122 96 150" stroke="#D4AF6A"/>
+    <path d="M120 61 C 118 94 124 116 120 150" stroke="#A9B9A4"/>
+    <path d="M144 61 C 146 88 140 124 144 150" stroke="#E2E4DC"/>
+    <path d="M168 61 C 166 96 172 114 168 150" stroke="#F6F0E2" opacity=".6"/>
+  </g>
+</svg>
