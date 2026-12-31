@@ -13,6 +13,7 @@
    WARNINGS (exit code 0) — review, then decide:
      · non-US spellings in English copy
      · guardrail words (overclaiming or luxury clichés)
+     · Chinese characters missing from the display font
      · placeholder studio email still in place
    ═══════════════════════════════════════════════════════════════ */
 
@@ -61,6 +62,11 @@ for (const m of html.matchAll(/data-i18n="(\w+)"[^>]*>([^<]*)</g)) {
   seen.add(key);
   if (!(key in en)) { errors.push(`index.html uses data-i18n="${key}" but STRINGS.en has no such key`); continue; }
   if (decode(text) !== en[key]) errors.push(`Fallback mismatch for "${key}"\n      html: ${decode(text)}\n      js:   ${en[key]}`);
+}
+
+for (const m of html.matchAll(/data-(?:other|i18n-label)="(\w+)"/g)) {
+  seen.add(m[1]);
+  if (!(m[1] in en)) errors.push(`index.html uses "${m[1]}" in data-other or data-i18n-label but STRINGS.en has no such key`);
 }
 
 for (const m of html.matchAll(/data-i18n-html="(\w+)">([\s\S]*?)<\/h1>/g)) {
@@ -113,7 +119,16 @@ for (const l of langs) {
   }
 }
 
-/* ── 6 · Launch blockers ──────────────────────────────────── */
+/* ── 6 · Chinese display font covers the copy ──────────────── */
+
+const subsetList = path.join(dir, "assets/fonts/wenkai-characters.txt");
+if (fs.existsSync(subsetList)) {
+  const have = new Set(fs.readFileSync(subsetList, "utf8"));
+  const lacking = [...new Set(Object.values(STRINGS.zh || {}).join(""))].filter((c) => /[\u3400-\u9fff]/.test(c) && !have.has(c));
+  if (lacking.length) warnings.push(`Characters not in the WenKai font file: ${lacking.join("")} — they show in a system font in headings (README, section 10)`);
+}
+
+/* ── 7 · Launch blockers ──────────────────────────────────── */
 
 if (/REPLACE-WITH-STUDIO-EMAIL/.test(js)) warnings.push(`STUDIO_EMAIL in script.js is still the placeholder — inquiry form is not launch-ready`);
 
