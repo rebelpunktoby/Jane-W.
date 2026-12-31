@@ -35,9 +35,9 @@
       navGallery: "Gallery",
       navContact: "Contact",
 
-      heroEyebrow: "Lingnan lineage · Contemporary craft",
+      heroEyebrow: "Lingnan references · Contemporary craft",
       heroHeadline: '<span class="hl-line"><span>Wearable Art.</span></span><span class="hl-line"><span><em>Timeless Blessings.</em></span></span>',
-      heroSubtitle: "Hand-embroidered objects informed by Lingnan visual culture — thread, color, and a quiet blessing carried into contemporary life.",
+      heroSubtitle: "Hand-embroidered objects informed by Lingnan visual culture\u00A0— thread, color, and a quiet blessing carried into contemporary life.",
       ctaCatalog: "Request catalog",
       ctaCollections: "View collections",
       ctaTrade: "Trade inquiry",
@@ -51,13 +51,13 @@
       stEyebrow: "The studio",
       stTitle: "Studio Story",
       stBody1: "Jane Wu ArtCraft Studio carries traditional motifs into contemporary objects, worked stitch by stitch. The studio focuses on hand-embroidered works and decorative pieces informed by Lingnan visual culture. We welcome inquiries from overseas boutiques, galleries, designers, and business buyers who value objects made with care and cultural meaning.",
-      stBody2: "Jane Wu ArtCraft Studio explores how traditional motifs and embroidery techniques can live within contemporary objects. Informed by Lingnan visual culture, the studio values careful making, material character, and the warmth carried by symbolic imagery.",
+      stBody2: "The studio explores how traditional motifs and embroidery techniques can live within contemporary objects. Informed by Lingnan visual culture, it values careful making, material character, and the warmth carried by symbolic imagery.",
 
       colEyebrow: "Four collection families",
       colTitle: "Collections",
       colWearTag: "Jewelry · Accessories",
       colWearTitle: "Wearable Gifts",
-      colWearBody: "Hand-embroidered jewelry and accessories drawn from auspicious motifs — small pieces that carry a quiet blessing into everyday dress.",
+      colWearBody: "Hand-embroidered jewelry and accessories drawing on auspicious motifs\u00A0— small pieces that keep a wish close in everyday dress.",
       colWearAlt: "Butterfly-shaped earrings hand-embroidered in blue and green silk thread, on kraft paper",
       colHomeTag: "Interior objects",
       colHomeTitle: "Home & Desk Objects",
@@ -71,7 +71,7 @@
 
       craftEyebrow: "Every stitch",
       craftTitle: "Craft & Materials",
-      craftBody: "Every stitch draws on traditional embroidery techniques. Silk thread catches the light; auspicious motifs and carefully paired materials carry familiar symbols into the objects of contemporary life.",
+      craftBody: "Every stitch draws on traditional embroidery techniques. Silk thread catches the light; auspicious motifs and carefully paired materials let familiar symbols settle into everyday objects.",
       mat1: "Embroidery",
       mat2: "Silk, glass, rattan, and metal",
       mat3: "Selected woods and wood-framed presentation pieces",
@@ -102,7 +102,7 @@
 
       galEyebrow: "Selected works",
       galTitle: "Gallery",
-      galBody: "A first edit of embroidered jewellery, brooches, hair accessories, and gifting charms.",
+      galBody: "A first edit of embroidered jewelry, brooches, hair accessories, and gifting charms.",
       gal01Alt: "Two pairs of floral embroidered earrings with pearl studs on cocoa paper",
       gal02Alt: "Two pairs of diamond-shaped embroidered drop earrings with pearl studs",
       gal03Alt: "Blue butterfly embroidered drop earrings photographed in raking light",
@@ -147,14 +147,14 @@
       formNote: "This site has no server. Sending opens a pre-filled message in your own email application — nothing is submitted or stored here.",
       mailSubject: "Inquiry — Jane Wu ArtCraft Studio",
 
-      footLine: "Lingnan craft, carried into contemporary life",
+      footLine: "Lingnan references, stitched into contemporary life",
       footCopy: "© 2026 Jane Wu ArtCraft Studio"
     },
 
     zh: {
       docLang: "zh-Hant",
       htmlTitle: "Jane Wu 文創藝術工作室 — 佩戴於身的藝術與祝福",
-      metaDescription: "汲取嶺南視覺文化靈感的手工刺繡器物——絲線、色彩與含蓄的祝福，走入當代生活。歡迎商務與客製洽詢。",
+      metaDescription: "手工刺繡器物，取材自嶺南視覺文化——絲線、色彩，與一份含蓄的祝福，走進當代生活。歡迎商務及訂製查詢。",
       skip: "跳至主要內容",
       menu: "選單",
       toggleLabel: "EN",
@@ -168,9 +168,9 @@
       navGallery: "作品圖集",
       navContact: "聯絡",
 
-      heroEyebrow: "嶺南脈絡 · 當代手作",
+      heroEyebrow: "嶺南意象 · 當代工藝",
       heroHeadline: '<span class="hl-line"><span>佩戴於身的</span></span><span class="hl-line"><span><em>藝術與祝福</em></span></span>',
-      heroSubtitle: "汲取嶺南視覺文化靈感的手工刺繡器物——絲線、色彩與含蓄的祝福，走入當代生活。",
+      heroSubtitle: "手工刺繡器物，取材自嶺南視覺文化——絲線、色彩，與一份含蓄的祝福，走進當代生活。",
       ctaCatalog: "索取產品圖冊",
       ctaCollections: "查看系列",
       ctaTrade: "商務洽詢",
@@ -183,14 +183,14 @@
 
       stEyebrow: "工作室",
       stTitle: "工作室的故事",
-      stBody1: "Jane Wu 文創藝術工作室，將傳統東方祥瑞圖騰，一針一線地帶入當代生活器物。工作室專注於手工刺繡作品與裝飾陳設，並從嶺南視覺文化汲取靈感。我們歡迎海外買手店、藝文空間、設計師及商務買家的合作洽詢，為珍視細緻手作與文化寓意的人，帶來值得細看的器物。",
-      stBody2: "Jane Wu 文創藝術工作室探索傳統圖騰與刺繡技藝如何走入當代器物。工作室從嶺南視覺文化汲取靈感，重視細緻手作、材質本身的性格，以及祥瑞意象所承載的溫度。",
+      stBody1: "Jane Wu 文創藝術工作室把傳統紋樣一針一線帶進當代器物。工作室專注手工刺繡作品與裝飾擺設，取材自嶺南視覺文化。歡迎看重用心製作與文化寓意的海外精品店、畫廊、設計師及商務買家，與我們聯絡合作。",
+      stBody2: "工作室探索傳統紋樣與刺繡技藝，如何在當代器物中延續。從嶺南視覺文化出發，重視細緻的製作、材質本身的性格，以及吉祥意象所承載的溫度。",
 
       colEyebrow: "四大系列",
       colTitle: "系列作品",
       colWearTag: "飾品 · 配件",
       colWearTitle: "可佩戴小物",
-      colWearBody: "從祥瑞圖騰汲取靈感的手工刺繡飾品，讓一份含蓄的祝福，隨日常穿搭貼身而行。",
+      colWearBody: "手工刺繡飾品與配件，取材自吉祥紋樣——小小一件，讓心願隨日常衣著貼身而行。",
       colWearAlt: "以藍綠色絲線手工刺繡而成的蝴蝶造型耳環，置於牛皮紙上",
       colHomeTag: "空間器物",
       colHomeTitle: "家居與桌面陳設",
@@ -204,7 +204,7 @@
 
       craftEyebrow: "一針一線",
       craftTitle: "工藝與材質",
-      craftBody: "每一針，皆循傳統刺繡技藝而來。絲線映光，祥瑞圖騰與細緻的材質相配，讓熟悉的文化意象，靜靜走入當代生活的器物。",
+      craftBody: "每一針，都取法傳統刺繡技藝。絲線映光；吉祥紋樣與細心搭配的材質相襯，讓熟悉的意象，靜靜融入日常器物。",
       mat1: "刺繡",
       mat2: "真絲、玻璃、藤編與金屬",
       mat3: "精選木材與木框展示作品",
@@ -230,7 +230,7 @@
       pr5Alt: "線描圖：置於小展示座上的完成作品",
 
       tradeEyebrow: "零售商 · 設計師 · 文化買家",
-      tradeTitle: "攜手同行。",
+      tradeTitle: "與我們合作。",
       tradeBody: "Jane Wu 文創藝術工作室歡迎獨立零售商、博物館商店、室內設計師、文化機構及企業禮贈買家的合作洽詢。系列涵蓋輕巧的刺繡飾品、雙面繡陳設及木框展示作品。歡迎聯絡我們，共同討論產品圖冊、採購數量、客製概念、目標時間與包裝方式。",
 
       galEyebrow: "精選作品",
@@ -251,7 +251,7 @@
 
       conEyebrow: "展開對話",
       conTitle: "聯絡",
-      conBody: "索取工作室產品圖冊，或與我們聊聊您的店鋪、您的受眾，以及想一同成就的作品。",
+      conBody: "歡迎索取工作室產品圖冊，或直接告訴我們您的店鋪、顧客，以及心目中的計劃。",
       fName: "姓名",
       fCompany: "公司或店鋪名稱",
       fBizType: "業務類型",
@@ -280,7 +280,7 @@
       formNote: "本網站不設伺服器。送出後將於您的電子郵件程式中開啟預先填好的郵件——本頁不會提交或儲存任何資料。",
       mailSubject: "合作洽詢 — Jane Wu 文創藝術工作室",
 
-      footLine: "嶺南工藝，走入當代生活",
+      footLine: "嶺南意象，繡入當代生活",
       footCopy: "© 2026 Jane Wu 文創藝術工作室"
     }
     /* es: { … }  ← add Spanish here later */
@@ -295,6 +295,18 @@
   try { storedLang = localStorage.getItem(LANG_KEY); } catch (e) { storedLang = null; }
   var lang = (storedLang && STRINGS[storedLang]) ? storedLang : "en";
 
+  /* Chinese paragraphs: keep the last four characters together so a
+     line never ends on a stranded one- or two-character tail (生活。).
+     Joins them with invisible word joiners (U+2060) at display time;
+     the strings above stay clean. Short labels are left alone. */
+  var CJK_TAIL = /([㐀-鿿]{4})([。，、！？」』]*)$/;
+  function keepTail(text) {
+    if (text.length < 16) return text;
+    return text.replace(CJK_TAIL, function (m, chars, punct) {
+      return chars.split("").join("⁠") + punct;
+    });
+  }
+
   function applyLanguage(l) {
     var s = STRINGS[l];
     if (!s) return;
@@ -306,7 +318,8 @@
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var key = el.getAttribute("data-i18n");
-      if (s[key] !== undefined) el.textContent = s[key];
+      if (s[key] === undefined) return;
+      el.textContent = (l === "zh" && el.tagName === "P") ? keepTail(s[key]) : s[key];
     });
     document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
       var key = el.getAttribute("data-i18n-html");
