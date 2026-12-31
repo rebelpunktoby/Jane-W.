@@ -92,7 +92,8 @@ Add an `es: { … }` block after `zh` in `STRINGS`, with every key. The switchin
 ### Typesetting conventions
 
 - **Em dashes in English** are spaced, with a non-breaking space before the dash so it never starts a line: ` — ` in `script.js`, `&nbsp;— ` in `index.html`.
-- **Chinese paragraphs** keep their last four characters together automatically. `script.js` (`keepTail`) joins them with invisible word joiners at display time, for `<p>` elements in Chinese only. Write Chinese strings normally; don't add joiners by hand.
+- **Chinese line breaks** are handled automatically for `<p>` text: `script.js` (`keepWords`) keeps words whole and the closing six characters together, using invisible word joiners at display time. Write Chinese strings normally.
+- **Opening language:** a saved choice wins. Otherwise Chinese-language browsers open in 繁中 and all others in English.
 - **English widows** are handled in CSS with `text-wrap: pretty` (see the checklist in section 7).
 
 ### Things not to touch while editing copy
@@ -166,7 +167,7 @@ After a line-break audit and an independent review. Removed the repeated "carry 
 | `galBody` | EN "jewellery" → "jewelry" |
 | `footLine` | EN "Lingnan references, stitched into contemporary life"; 繁中 嶺南意象，繡入當代生活 |
 | `og:locale:alternate` | `zh_TW` → `zh_HK` |
-| `script.js` | `keepTail` helper for Chinese paragraph last lines (display only) |
+| `script.js` | `keepWords` helper for Chinese line breaks (display only) |
 
 ---
 
@@ -175,11 +176,6 @@ After a line-break audit and an independent review. Removed the repeated "carry 
 - [ ] **Studio email.** `script.js` → `STUDIO_EMAIL` is still `REPLACE-WITH-STUDIO-EMAIL@example.com`. The inquiry form opens an email to this address, so the site isn't launch-ready until it's real.
 - [ ] **Photography rights (launch blocker).** Confirm usage rights for every supplied product photograph; some carry a third-party watermark in the corner.
 - [ ] **JSON-LD description** in `<head>` still reads "…for contemporary gifting and display." It was left out of the December pass on purpose; approve a revision separately if wanted.
-- [ ] **English widows (one CSS line).** Add to `styles.css`, near the base paragraph styles:
-  ```css
-  p { text-wrap: pretty; }
-  ```
-  Measured with the site fonts, this clears every single-word last line in the English. Browsers that don't support it ignore it.
 - [ ] **Locked Chinese labels still in Taiwan register.** These were kept unchanged on purpose and now sit beside Hong Kong copy: 商務與客製 (nav), 洽談客製 / 商務洽詢 (CTAs), 商務禮贈與客製 (collection title), 客製合作 (form option), 合作洽詢 (email subject), 圖騰 and 汲取…靈感 in the Making Process (`prEyebrow`, `pr1Title`, `pr1Body`, `pr1Alt`, `pr3Body`). Two body paragraphs outside both passes also carry it: `tradeBody` (客製, 洽詢) and `colCusBody` (受眾). Approve a label pass to move them to 訂製 / 查詢 / 紋樣 / 顧客.
 - [ ] **Photography.** Replace placeholders in `assets/images/` as shoots come in — same filenames, no code changes.
 - [ ] **Still to shoot.** Home & Desk Objects, a Signature display piece, and Custom Business Gifts. These use deliberate placeholders. Five necklace images stay out until exact-product composites are ready.

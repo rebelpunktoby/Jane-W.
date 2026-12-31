@@ -168,9 +168,9 @@ body.zh .menu-toggle{font-family:var(--font-zh-sans)}
 .headline{
   font-family:var(--font-display);
   font-weight:400;
-  font-size:clamp(2.6rem,5.2vw,4.6rem);
+  font-size:clamp(2.4rem,4.1vw,4.4rem);
   line-height:1.08;letter-spacing:.005em;
-  color:var(--ink-on-ivory);max-width:13ch;
+  color:var(--ink-on-ivory);max-width:none;
 }
 .headline .hl-line{display:block;overflow:hidden;padding-bottom:.06em}
 .headline .hl-line>span{
@@ -323,7 +323,7 @@ body.zh .studio-lede{font-family:var(--font-zh-serif);font-weight:400;line-heigh
 /* ── 3 · Collections ───────────────────────────────────────── */
 .collections-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(16.5rem,1fr));
+  grid-template-columns:repeat(4,minmax(0,1fr));
   gap:clamp(1.8rem,3vw,2.8rem);
   max-width:88rem;margin:0 auto;
 }
@@ -405,12 +405,6 @@ body.zh .index-name{font-family:var(--font-zh-serif);font-weight:400;line-height
 .step-art{
   width:100%;max-width:15rem;height:auto;
   margin-bottom:.9rem;
-}
-.step-num{
-  font-family:var(--font-display);
-  font-size:1.05rem;font-style:italic;
-  color:var(--gold-bright);        /* decorative numeral, aria-hidden */
-  line-height:1.2;margin-bottom:.25rem;
 }
 .process-seq h3{
   font-family:var(--font-sans);font-size:.98rem;font-weight:500;
@@ -577,3 +571,12 @@ html.no-js .thread.rule{transform:scaleX(1)}
   .material-index li{flex-direction:column;gap:.3rem}
   .process-seq li{flex:0 0 74vw}
 }
+
+/* ── Line breaks ───────────────────────────────────────────── */
+p,li{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+body.zh{line-break:strict}
+
+/* Four collections: a row of four, then two by two, then one. Never three and one. */
+@media (max-width:1100px){.collections-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.collections-grid{grid-template-columns:minmax(0,1fr)}}

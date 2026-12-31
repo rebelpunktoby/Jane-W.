@@ -293,17 +293,26 @@
   var metaDesc = document.querySelector('meta[name="description"]');
   var storedLang;
   try { storedLang = localStorage.getItem(LANG_KEY); } catch (e) { storedLang = null; }
-  var lang = (storedLang && STRINGS[storedLang]) ? storedLang : "en";
+  /* A saved choice wins. Otherwise Chinese-language browsers open in Chinese. */
+  var browserLang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+  var lang = (storedLang && STRINGS[storedLang]) ? storedLang : (/^zh\b/i.test(browserLang) ? "zh" : "en");
 
-  /* Chinese paragraphs: keep the last four characters together so a
-     line never ends on a stranded one- or two-character tail (生活。).
-     Joins them with invisible word joiners (U+2060) at display time;
-     the strings above stay clean. Short labels are left alone. */
-  var CJK_TAIL = /([㐀-鿿]{4})([。，、！？」』]*)$/;
-  function keepTail(text) {
+  /* Chinese line breaks: keep each word whole, and keep the closing six
+     characters together, so a line never splits a word or ends on a stub.
+     Uses invisible word joiners (U+2060) at display time; the strings above
+     stay clean. Short labels are left alone. */
+  var WJ = "\u2060";
+  var CJK_TAIL = /((?:[\u3400-\u9fff]\u2060?){5}[\u3400-\u9fff])([\u3002\uff0c\u3001\uff01\uff1f\u300d\u300f]*)$/;
+  var segmenter = (window.Intl && Intl.Segmenter) ? new Intl.Segmenter("zh-HK", { granularity: "word" }) : null;
+  function keepWords(text) {
     if (text.length < 16) return text;
+    if (segmenter) {
+      text = Array.from(segmenter.segment(text), function (part) {
+        return /^[\u3400-\u9fff]{2,4}$/.test(part.segment) ? part.segment.split("").join(WJ) : part.segment;
+      }).join("");
+    }
     return text.replace(CJK_TAIL, function (m, chars, punct) {
-      return chars.split("").join("⁠") + punct;
+      return chars.replace(/\u2060/g, "").split("").join(WJ) + punct;
     });
   }
 
@@ -319,7 +328,7 @@
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var key = el.getAttribute("data-i18n");
       if (s[key] === undefined) return;
-      el.textContent = (l === "zh" && el.tagName === "P") ? keepTail(s[key]) : s[key];
+      el.textContent = (l === "zh" && el.tagName === "P") ? keepWords(s[key]) : s[key];
     });
     document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
       var key = el.getAttribute("data-i18n-html");
@@ -334,7 +343,6 @@
     langToggle.setAttribute("aria-label", s.toggleAria);
     langToggle.setAttribute("lang", s.toggleLang);
 
-    try { localStorage.setItem(LANG_KEY, l); } catch (e) { /* private mode: non-fatal */ }
   }
 
   function replayHeadline() {
@@ -346,6 +354,7 @@
 
   langToggle.addEventListener("click", function () {
     lang = lang === "en" ? "zh" : "en";
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode: non-fatal */ }
     applyLanguage(lang);
     replayHeadline(); /* headline re-rises in the new language */
   });
