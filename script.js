@@ -131,7 +131,7 @@
       errMessage: "Write a short message.",
 
       footLine: "Lingnan references, stitched into contemporary life",
-      footCopy: "© 2026 Jane Wu ArtCraft Studio"
+      footCopy: "© 2027 Jane Wu ArtCraft Studio"
     },
 
     zh: {
@@ -248,7 +248,7 @@
       errMessage: "請寫下簡短留言。",
 
       footLine: "嶺南意象，繡入當代生活",
-      footCopy: "© 2026 Jane Wu 文創藝術工作室"
+      footCopy: "© 2027 Jane Wu 文創藝術工作室"
     }
     /* es: { … }  ← add Spanish here later */
   };
